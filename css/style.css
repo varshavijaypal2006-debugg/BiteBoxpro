@@ -39,4 +39,418 @@
         border-bottom: 2px solid red;
 
     }
-    
+    .hero{
+        height: 90vh;
+        background: url("../image/banner.png") no-repeat center/cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        font-size: 30px;
+        /*Increase as needed*/
+        font-weight: bold;
+    }
+    .hero button{
+        margin-top: 15px;
+        padding: 10px 20px;
+        background: red;
+        border: none;
+        border-radius: 5px;
+        color: white;
+        cursor: pointer;
+        font-size: 15px;
+    }
+    .hero button:hover{
+        background: darkred;
+        transform: scale(1.05);
+        box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+    .video-section{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding:50px;
+        gap:40;
+    }
+    .vedio-text{
+        flex:1;
+    }
+    .vedio-box{
+        flex: 1;
+    }
+    .video-box video{
+        width:100%;
+        border-radius: 20px;
+     }
+     .video-text h2{
+        font-size:32px;
+        margin-bottom:15px;
+     }
+     .video-text p{
+        font-size: 18px;
+        color: #444444;
+     }
+     /* about section*/
+     .about{
+        text-align: center;
+        padding: 60px 20px;
+        background-color: #fff;
+     }
+     .about h2{
+        font-size: 32px;
+        margin-bottom: 20px;
+        color: royalblue;
+     }
+     .about p{
+        max-width: 700px;
+        margin: auto;
+        font-size: 18px;
+        color: #555;
+        line-height: 1.6;
+     }
+     /* about page design*/
+     /*Design card*/
+     .card{
+        background-color: #ffffff;
+        padding: 15px;
+        border-radius: 10px;
+        text-align: center;
+        box-shadow: 0px 4px 10px grey;
+        /* box-shadow horizontal-offset vertical-offer*/
+      }
+     .card img{
+        width:100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 10px;
+     }
+     .card button{
+        background: red;
+        color:white;
+        border:none;
+        padding:6px 12px;
+        border-radius: 5px;
+        cursor:pointer;
+        margin-top: 5px;
+     }
+     .card button:hover{
+        background:darkred;
+     }
+     .menu-container{
+        display: grid;
+        grid-template-columns: repeat(4,1fr);
+        gap: 20px;
+        padding:20px;
+     }
+
+      .category-icons{
+        display: flex;
+        gap: 20px;
+        padding: 20px;
+        overflow: auto;
+        background: #fff;
+        justify-content: center;
+     }
+     .icons-box{
+        min-width:100px;
+        text-align: center;
+        cursor: pointer;
+        transition: 0.35;
+     }
+     .icons-box img{
+        width: 70%;
+        height: 70%;
+        object-fit: cover;
+        border-radius: 50%;
+        border: 2px solid #444;
+        padding:5px;
+     }
+     .icons-box p{
+        margin-top: 8px;
+        font-size: 14px;
+     }
+     .icons-box img:hover{
+        margin-top: 8px;
+        font-size: 14px;
+     }
+     .icons-box p:hover{
+        color: red;
+     }
+
+     header{
+      position: sticky;
+      top:0;
+      z-index: 1000;
+     }
+     /* cart page design*/
+     /*Style the table*/
+     table{
+      width:70;
+      border-collapse:collapse;
+      /*merge the border, we can use sepreat to use border*/
+      background: #fff;
+      border-radius: 10px; /*curv of border*/
+      overflow:hidden; /*hide exta data*/
+      margin:auto;
+     }
+     thead{
+      background-color: #f80202;
+      color:white;
+     }
+ th,td{
+   padding:15px;
+   text-align:center;
+ }
+
+ tbody tr{
+   border-bottom:1px solid #ddd; /*visible border below tr so it can visible*/
+ }
+ .iteam{
+   display: flex;
+   align-items: center;
+   gap:15px;
+ }
+ .iteam img{
+   width: 50px;
+   height: 50px;
+   object-fit: cover;
+   border-radius: 10px;
+ }
+
+ .remove{
+   background: red;
+   color:white;
+   border:none;
+   padding:5px 10px;
+   cursor:pointer;
+   border-radius: 5px;
+ }
+ .remove:hover{
+   background: darkred;
+ }
+ .grand-total td{
+   font-weight: bold;
+   font-size: 18px;
+ }
+ .grand-total button{
+   margin-top: 15px;
+   padding:10px 20px;
+   background: red;
+   color:white;
+   border:none;
+   border-radius: 5px;
+   cursor:pointer;
+ }
+ .grand-total button:hover{
+   background-color: darkred;
+ }
+ /*affter*/
+ .qty-box{
+   display:flex;
+   align-items: center;
+   justify-content: center;
+   gap:10px;
+ }
+ 
+ .qty-box button{
+   width:28px;
+   height:28px;
+   border:none;
+   background:red;
+   color: white;
+   font:16px;
+   border-radius: 4px;
+   cursor:pointer;
+ }
+ .qty-box button:hover{
+   background: #cc0000;
+ }
+.qty-box span{
+   font-size: 16px;
+   font-weight: bold;
+   min-width: 20px;
+   text-align: center;
+}
+
+/*======Auth  css =======*/
+/* login and register page*/
+.auth-container{
+   height: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   background: linear-gradient(135deg,#000,#1c1c1c);
+}
+.auth-box{
+   background: white;
+   padding:40px;
+   border-radius:10px;
+   width:320px;
+   text-align:center;
+   box-shadow:0 8px 25px rgb(147,131,141);
+}
+.auth-box h2{
+   margin-bottom:20px;
+   color:#000;
+}
+.auth-box input{
+   width:100%;
+   padding: 10px;
+   margin: 10px 0;
+   border: 1px solid #ddd;
+   border-radius: 5px;
+   outline: none;
+}
+.auth-box input:focus{
+   border-color: red;
+}
+.auth-box button{
+   width: 100%;
+   padding: 10px;
+   background-color: red;
+   color: white;
+   border-radius: 5px;
+   margin-top: 10px;
+   cursor: pointer;
+}
+.auth-box button:hover{
+   background-color: red;
+}
+.auth-box p{
+   margin-top: 15px;
+   font-size: 14px;
+}
+.auth-box a{
+   color: red;
+   text-decoration: none;
+}
+
+/*Start the bite deals page*/
+.deals-page{
+   padding: 40px;
+   background: #f8f8f8;
+} 
+.deal-hero{
+   background: linear-gradient(to right, #434343, #000000);;
+   color: white;
+   padding:40px;
+   text-align: center;
+   border-radius: 10px;
+   /* margin-bottom:40px;
+   margin-top: 20px; */
+   margin: 15px;
+}
+.deal-hero p{
+   font-size: 18px;
+}
+/* title*/
+.section-title{
+   margin: 30px 0px 20px;
+   font-size: 28px;
+   color:#000;
+}
+.combo-section{
+   padding:40px;
+   background: #fff;
+}
+.combo-container{
+   display: grid;
+   grid-template-columns: repeat(3,1fr);
+   gap:25px;
+}
+
+
+
+.combo-card{
+   background: #fff;
+   padding: 20px;
+   border-radius: 12px;
+   text-align: center;
+   box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+   transition: 0.3; /*css trasition allows*/
+}
+.combo-card img{
+   width:100px;
+   border-radius: 10px;
+   margin-bottom: 15px;
+}
+.combo-card h4{
+   margin:10px 0px;
+}
+.combo-card h4 span{
+   text-decoration: line-through;
+   color:gray;
+   margin-right: 10px;
+}
+.combo-card button{
+   background: red;
+   color: white;
+   border:none;
+   padding:8px 15px;
+   border-radius: 6px;
+   cursor: pointer;
+}
+.combo-card button:hover{
+   background: darkred;
+}
+
+/* Moves the element along the y- axix (vertical directio)
+
+-Box Move up by 8 pixels.
+Box Move down by 8 pixels*/
+
+/* translateY() Move up or down
+translateX() Move left or right*/
+
+/* translate means row*/
+.combo-card:hover{
+   transform: translateY(8px);
+}
+/* Day wise offer design*/
+
+.deal-container{
+   display: grid;
+   grid-template-columns: repeat(3,1fr);
+   gap:20px;
+
+}
+.deal-card{
+   background: white;
+   padding:20px;
+   border-radius: 10px;
+   text-align: center;
+   transition:0.3;
+   box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+.deal-card h3{
+   margin-bottom: 10px;
+}
+.deal-card span{
+   display: inline-block;
+   margin-top: 10px;
+   padding: 5px 10px;
+   background: black;
+   color:white;
+   border-radius: 5px;
+}
+.deal-card:hover{
+   transform: translateY(-8px);
+   transform:scale(0.9);
+}
+.deal-card span:hover{
+   background: darkred;
+}
+.red{
+   border-top: 5px solid red;
+}
+
+
+.deal-container{
+   display: grid;
+   grid-template-columns: repeat(3 1fr);
+   gap:20px;
+
+}
+.deal-container h3{
+   margin-bottom: 10px;
+}

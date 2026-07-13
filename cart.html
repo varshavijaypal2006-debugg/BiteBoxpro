@@ -1,11 +1,144 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
     <title>Document</title>
 </head>
+
 <body>
-    <h1>This is cart</h1>
+    <!--This is header section-->
+    <nav>
+        <img src="image/logo.png" width="180px">
+        <ul>
+            <li><a href="home.html" class="active">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="Bite Deals.html">Bite Deals</a></li>
+            <li><a href="cart.html"><i class="fa-solid fa-cart-shopping"></i>cart</a></li>
+            <li><a href="Login.html"><i class="fa-solid fa-arrow-right-to-bracket"></i>login</a></li>
+        </ul>
+    </nav>
+    <header>
+
+    </header>
+    <!--end header section-->
+    <!--Create table-->
+    <section class="cart">
+        <h2>your cart</h2>
+        <table>
+            <thead>
+                <th>Iteam</th>
+                <th>Price</th>
+                <th>Qty</th>
+                <th>Total</th>
+                <th>Remove</th>
+            </thead>
+
+        
+            <tbody>
+                <!--Each row have 5 td tags-->
+                <!--First row-->
+                <tr>
+                    <!--1st td-->
+                    <td class="iteam">
+                        <img src="image/burger-card1.png">
+                        <div>
+                            <h4>Cheese Burger</h4>
+                            <p>Juicy grilled burger</p>
+                        </div>
+                    </td>
+                    <td>₹199</td>
+
+                    
+                    <td>
+                        <div class="qty-box">
+                            <button>-</button>
+                            <span>1</span>
+                            <button>+</button>
+                        </div>
+                    </td>
+                    <td>₹199</td>
+                    <td><button class="remove">❌</button></td>
+                </tr>
+
+                <!--second row-->
+                <tr>
+                    <td class="iteam">
+                        <img src="image/coffee.png">
+                        <div>
+                            <h4>Hot coffee</h4>
+                            <p>Finishly brewed priemium coffiee with a rich armoa and smooth satisfying</p>
+                        </div>
+                    </td>
+                    <td>₹79</td>
+                    <td>
+                        <div class="qty-box">
+                            <button>-</button>
+                            <span>1</span>
+                            <button>+</button>
+                        </div>
+                    </td>
+                    <td>₹79</td>
+                    <td><button class="remove">❌</button></td>
+                </tr>
+
+                <!--Third row-->
+                <tr>
+                    <td class="iteam">
+                        <img src="image/momos.png">
+                        <div>
+                            <h4>Steamed veg momos</h4>
+                            <p>Soft dumplings with spicy chutney</p>
+                        </div>
+                    </td>
+                    <td>₹179</td>
+                    <td>
+                        <div class="qty-box">
+                            <button>-</button>
+                            <span>1</span>
+                            <button>+</button>
+                        </div>
+                    </td>
+                    <td>₹179</td>
+                    <td><button class="remove">❌</button></td>
+                </tr>
+
+                <!--Fourth row-->
+                <tr>
+                    <td class="iteam">
+                        <img src="image/fries.png">
+                        <div>
+                            <h4>Fries French</h4>
+                            <p>Crispy golden fries, perfectly seasoned and served hot for the unlimate crunchy snack</p>
+                        </div>
+                    </td>
+                    <td>₹279</td>
+                    <td>
+                        <div class="qty-box">
+                            <button>-</button>
+                            <span>1</span>
+                            <button>+</button>
+                        </div>
+                    </td>
+                    <td>₹279</td>
+                    <td><button class="remove">❌</button></td>
+                </tr>
+
+
+
+
+
+                <tr class="grand-total">
+                    <td colspan="3">Grand Total</td>
+                    <td>797</td>
+                    <td><button>Process</button></td>
+                </tr>
+                <!--row end-->
+            </tbody>
+        </table>
+    </section>
 </body>
+
 </html>
