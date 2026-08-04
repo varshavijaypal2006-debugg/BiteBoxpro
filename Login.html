@@ -4,10 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
+    <script src="https://kit.fontawesome.com/b9cb7c3844.js" crossorigin="anonymous"></script>
     <title>Document</title>
 </head>
 <body>
-    <h1>This is Login page</h1>
+
     <!--This is header section-->
         <nav>
             <img src="image/logo.png" width="180px">
@@ -25,12 +26,22 @@
        <section class="auth-container">
         <div class="auth-box">
         <h2>Login to Bite<span>Box</span></h2>
-        <from>
-            <input type="email" placeholder="Enter Email" required>
-            <input type="password" placeholder="Enter passworld" required>
-            <button type="submit">Login</button>
-            </from>
-            <p><a href="">Forget passworld</a></p>
+        <form>
+            <input type="email" placeholder="Enter Email" id="email" required>
+            <div style="position: relative">
+            <input type="password" id="password" placeholder="Enter Password" required>
+
+            <span onclick="togglePassword()" style="position: absolute; right: 10px; top: 50%; transform: translateY(-50%); cursor: pointer;">
+                <i class="fa-solid fa-eye-slash"></i>
+                </span>
+                </div>
+
+                        <button type="button" onclick="login()">Login</button>
+
+            </form> 
+            
+            <p id="error" style="color:red"></p>
+            <p><a href="">Forget password</a></p>
             <p>Don't have an account<a href="">Signup</a></p>
             </div>
             </section>
